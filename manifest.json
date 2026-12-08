@@ -1,15 +1,15 @@
 {
   "format": 1,
   "min_launcher": 1,
-  "build": 2,
-  "version": "0.2",
-  "tag": "b2",
+  "build": 3,
+  "version": "0.3",
+  "tag": "b3",
   "engine": "4.3.stable",
-  "published": "2026-12-08T23:06:08Z",
-  "notes": "Co-op update: everyone needs build 2 to play together",
+  "published": "2026-12-08T23:38:43Z",
+  "notes": "Sandbox and dungeon test merged, chain lightning fix",
   "pck": {
-    "name": "Emberwatch-b2.pck",
-    "sha256": "c64ef006696d683e68d3c8e50225283e00fc5e0de855462f6516dfa04ad9da9f",
-    "size": 18770224
+    "name": "Emberwatch-b3.pck",
+    "sha256": "3a50b986f913e2d2976202c6d85102b1f5c9a9e546ee532ac172f0b379114e3d",
+    "size": 18771728
   }
 }
