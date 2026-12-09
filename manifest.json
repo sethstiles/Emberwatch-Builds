@@ -1,15 +1,15 @@
 {
   "format": 1,
   "min_launcher": 1,
-  "build": 4,
-  "version": "0.4",
-  "tag": "b4",
+  "build": 5,
+  "version": "0.5",
+  "tag": "b5",
   "engine": "4.3.stable",
-  "published": "2026-12-09T02:55:17Z",
-  "notes": "Check for updates on the title screen, new HUD and art pass, waves wait for you to start them, Escape menu, GUI scale, tower upgrades follow the cursor, smaller fireballs from the hand",
+  "published": "2026-12-09T03:49:40Z",
+  "notes": "Shot effects: every fireball looks a little different and keeps its charge size, embers, dirt, hit jolts, varied chain lightning; backgrounds fill the screen and the aurora sits higher",
   "pck": {
-    "name": "Emberwatch-b4.pck",
-    "sha256": "5a52e24757f036cc9553f80111a7421d6f68752216c99eafa02e31d2f9aaf815",
-    "size": 20538672
+    "name": "Emberwatch-b5.pck",
+    "sha256": "c453bd4d3e9a7ef37876d36f9e2d95ba057cd07dc30d550925958b42eabe4736",
+    "size": 28972688
   }
 }
