@@ -1,15 +1,15 @@
 {
   "format": 1,
   "min_launcher": 1,
-  "build": 7,
-  "version": "0.7",
-  "tag": "b7",
+  "build": 8,
+  "version": "0.8",
+  "tag": "b8",
   "engine": "4.3.stable",
-  "published": "2026-12-09T21:49:04Z",
-  "notes": "Six new full title scenes, mage about 15% smaller again",
+  "published": "2026-12-09T23:52:14Z",
+  "notes": "New backgrounds in all three biomes from your second Nano Banana set, village props and windmill, valley fix",
   "pck": {
-    "name": "Emberwatch-b7.pck",
-    "sha256": "90990dc485603c89c3ad80c566535ff3ce30d0327a807788b55cd125979ce77f",
-    "size": 30978880
+    "name": "Emberwatch-b8.pck",
+    "sha256": "f278a0aed573003acef06412254e1fdc9577e89255d9af9f62dfd21eba28e962",
+    "size": 31060032
   }
 }
