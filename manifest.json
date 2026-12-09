@@ -1,15 +1,15 @@
 {
   "format": 1,
   "min_launcher": 1,
-  "build": 5,
-  "version": "0.5",
-  "tag": "b5",
+  "build": 6,
+  "version": "0.6",
+  "tag": "b6",
   "engine": "4.3.stable",
-  "published": "2026-12-09T03:49:40Z",
-  "notes": "Shot effects: every fireball looks a little different and keeps its charge size, embers, dirt, hit jolts, varied chain lightning; backgrounds fill the screen and the aurora sits higher",
+  "published": "2026-12-09T05:57:10Z",
+  "notes": "Mage is 30% smaller, village background far layers and strip lights fixed, title landmarks blend into the scene",
   "pck": {
-    "name": "Emberwatch-b5.pck",
-    "sha256": "c453bd4d3e9a7ef37876d36f9e2d95ba057cd07dc30d550925958b42eabe4736",
-    "size": 28972688
+    "name": "Emberwatch-b6.pck",
+    "sha256": "eba91abb7e8af51fc0128024e6ca10ea0c34dd1e4edc00de82cb7573aad921fe",
+    "size": 27777408
   }
 }
